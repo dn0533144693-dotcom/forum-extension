@@ -1,6 +1,6 @@
 {
-  "version": "3.2",
+  "version": "3.3",
   "zip": "https://raw.githubusercontent.com/dn0533144693-dotcom/forum-extension/main/forum-extension.zip",
-  "sha256": "4165842ee9e13466f331a416ed20b01c1a21f7f3fc7a8e4e5530b7d14536cea0",
-  "notes": "גרסה ראשונה עם עדכון עצמי מתוך התוסף"
+  "sha256": "491cdb6779b88d3bc84016ddbd53e2fdeff60b11c9292f39dcc62eb1a5533e8e",
+  "notes": "גרסת בדיקה: מוצגת הגרסה בתחתית החלון"
 }
