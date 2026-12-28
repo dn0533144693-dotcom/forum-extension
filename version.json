@@ -1,6 +1,6 @@
 {
-  "version": "3.5",
+  "version": "3.6",
   "zip": "https://raw.githubusercontent.com/dn0533144693-dotcom/forum-extension/main/forum-extension.zip",
-  "sha256": "f24280a1df9f127d5471cfea792ee607a8eb7d6edfb14b159d4ee579952d63cf",
-  "notes": "בדיקת העדכון האוטומטי: ההערות של הגרסה מופיעות מעל כפתור העדכן"
+  "sha256": "a2a71e8477c8209cee8fc62c2c1e9e83246b87384a61cff9feacd1a9b1981c84",
+  "notes": "אייקון חדש לתוסף ותיקון בעדכון האוטומטי"
 }
